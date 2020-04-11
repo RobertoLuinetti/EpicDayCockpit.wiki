@@ -1,2 +1,4 @@
 Welcome to the EpicDayCockpit wiki!
-![image](https://user-images.githubusercontent.com/63187365/79023916-c12a6480-7b81-11ea-80d2-90a284a9928d.png)
+
+![image](https://user-images.githubusercontent.com/63187365/79039653-13e83880-7be3-11ea-9fb1-ba6f5b026acc.png)
+
